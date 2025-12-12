@@ -1,0 +1,22 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: itunes-search-api
+  cache:
+    type: caffeine
+    caffeine:
+      spec: maximumSize=100,expireAfterWrite=1h
+
+itunes:
+  api:
+    base-url: https://itunes.apple.com
+    default-artist: Taylor Swift
+    default-limit: 200
+    default-media: music
+
+logging:
+  level:
+    com.itunes.search: INFO
+    org.springframework.web: INFO
